@@ -172,13 +172,22 @@
           <a href="https://form.jotform.com/261856963778075" target="_blank" rel="noopener" class="embed-fallback-link">Having trouble? Open the form in a new tab &rarr;</a>
         </div>
 
-        <!-- Step 2: Calendly scheduling -->
+        <!-- Step 2: Calendly scheduling (unlocks after Step 1 is submitted) -->
         <div class="booking-step-card">
           <div class="step-label"><span>Step 2</span>Pick a Date &amp; Time</div>
-          <div class="embed-wrapper calendly-wrapper">
-            <div class="calendly-inline-widget" data-url="https://calendly.com/joannam-layos/30min?hide_gdpr_banner=1"></div>
+
+          <div class="step2-locked" id="step2Locked">
+            <div class="lock-icon" aria-hidden="true">&#128274;</div>
+            <p>Please complete Step 1 first. The scheduler unlocks automatically once your form is submitted.</p>
+            <button type="button" class="unlock-link" id="unlockStep2Btn">Already submitted? Unlock scheduler</button>
           </div>
-          <a href="https://calendly.com/joannam-layos/30min" target="_blank" rel="noopener" class="embed-fallback-link">Having trouble? Open the scheduler in a new tab &rarr;</a>
+
+          <div class="step2-content hidden" id="step2Content">
+            <div class="embed-wrapper calendly-wrapper">
+              <div class="calendly-inline-widget" data-url="https://calendly.com/joannam-layos/30min?hide_gdpr_banner=1"></div>
+            </div>
+            <a href="https://calendly.com/joannam-layos/30min" target="_blank" rel="noopener" class="embed-fallback-link">Having trouble? Open the scheduler in a new tab &rarr;</a>
+          </div>
         </div>
 
       </div>
